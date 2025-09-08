@@ -1,0 +1,90 @@
+2025-04-05 08:15:22.123 ERROR [http-nio-8080-exec-7] c.m.controller.UserController - Request failed: status=500, method=POST, uri=/api/users
+java.lang.NullPointerException: Cannot invoke 'String.trim()' on null
+    at com.myapp.service.UserService.validateEmail(UserService.java:88)
+    at com.myapp.service.UserService.createUser(UserService.java:54)
+    at com.myapp.controller.UserController.createUser(UserController.java:67)
+
+2025-04-05 08:16:01.456 WARN  [http-nio-8080-exec-9] c.m.security.AuthFilter - Authentication failed: status=401, uri=/api/admin/dashboard, ip=203.0.113.45
+    Reason: Invalid or expired JWT token
+
+2025-04-05 08:16:10.221 ERROR [http-nio-8080-exec-10] c.m.dao.UserDao - PostgreSQL error: connection refused
+org.postgresql.util.PSQLException: FATAL: password authentication failed for user "app_user"
+  Detail: Connection to database failed
+    at org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:627)
+    at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:164)
+    at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:215)
+    at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:52)
+    at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:216)
+    at org.postgresql.Driver.makeConnection(Driver.java:400)
+    at org.postgresql.Driver.connect(Driver.java:259)
+
+2025-04-05 08:16:15.333 ERROR [http-nio-8080-exec-11] c.m.service.PaymentService - External API timeout: status=504, service=payment-gateway
+java.net.SocketTimeoutException: Read timed out after 30s
+
+2025-04-05 08:17:01.444 ERROR [http-nio-8080-exec-12] c.m.dao.OrderDao - PostgreSQL error: duplicate key violates unique constraint
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "orders_pkey"
+  Detail: Key (order_id)=(ORD-1001) already exists.
+    at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2675)
+    at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2365)
+    at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:355)
+    at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:478)
+    at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:406)
+
+2025-04-05 08:17:10.111 ERROR [http-nio-8080-exec-13] c.m.controller.ReportController - Server error: status=500, uri=/api/reports/monthly
+java.lang.ArithmeticException: Division by zero in calculation
+
+2025-04-05 08:18:05.555 WARN  [http-nio-8080-exec-14] c.m.dao.LegacyDao - Oracle error: ORA-00942: table or view does not exist
+java.sql.SQLSyntaxErrorException: ORA-00942: table or view does not exist
+    at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:621)
+    at oracle.jdbc.driver.T4CTTIoer11.readError(T4CTTIoer11.java:366)
+    at oracle.jdbc.driver.T4CStatement.doOall8(T4CStatement.java:191)
+    at oracle.jdbc.driver.T4CStatement.executeForDescribe(T4CStatement.java:750)
+    at oracle.jdbc.driver.OracleStatement.executeMaybeDescribe(OracleStatement.java:984)
+    at oracle.jdbc.driver.OracleStatement.doExecuteWithTimeout(OracleStatement.java:1181)
+    at oracle.jdbc.driver.OracleStatement.executeInternal(OracleStatement.java:1825)
+    at oracle.jdbc.driver.OracleStatement.execute(OracleStatement.java:1776)
+    at com.myapp.dao.LegacyDao.loadData(LegacyDao.java:67)
+
+2025-04-05 08:18:12.666 ERROR [http-nio-8080-exec-15] c.m.dao.CustomerDao - Oracle error: ORA-01400: cannot insert NULL into ("PROD"."CUSTOMERS"."EMAIL")
+java.sql.SQLIntegrityConstraintViolationException: ORA-01400: cannot insert NULL into ("PROD"."CUSTOMERS"."EMAIL")
+    at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:621)
+    at oracle.jdbc.driver.T4CTTIoer11.readError(T4CTTIoer11.java:366)
+    at oracle.jdbc.driver.T4CPreparedStatement.doOall8(T4CPreparedStatement.java:199)
+    at oracle.jdbc.driver.T4CPreparedStatement.executeForRows(T4CPreparedStatement.java:1051)
+    at oracle.jdbc.driver.OraclePreparedStatement.executeForRowsWithTimeout(OraclePreparedStatement.java:10774)
+    at oracle.jdbc.driver.OraclePreparedStatement.executeLargeUpdate(OraclePreparedStatement.java:1186)
+    at oracle.jdbc.driver.OraclePreparedStatement.executeUpdate(OraclePreparedStatement.java:1162)
+
+2025-04-05 08:18:22.345 WARN  [http-nio-8080-exec-16] c.m.controller.StaticResourceController - Resource not found: status=404, path=/images/logo.png
+
+2025-04-05 08:19:01.234 ERROR [http-nio-8080-exec-17] c.m.service.DatabaseService - PostgreSQL error: too many connections
+org.postgresql.util.PSQLException: FATAL: sorry, too many clients already
+    at org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:627)
+    at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:164)
+    at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:215)
+    at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:52)
+    at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:216)
+
+2025-04-05 08:19:05.678 WARN  [http-nio-8080-exec-18] c.m.security.RateLimitFilter - Too many requests: status=429, ip=198.51.100.22
+
+2025-04-05 08:19:10.111 ERROR [http-nio-8080-exec-19] c.m.dao.ReportDao - Oracle error: ORA-01555: snapshot too old
+java.sql.SQLException: ORA-01555: snapshot too old: rollback segment number 10 with name "SYS_CATCH" too small
+    at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:621)
+    at oracle.jdbc.driver.T4CTTIoer11.readError(T4CTTIoer11.java:366)
+    at oracle.jdbc.driver.T4C8Oall.processError(T4C8Oall.java:1154)
+    at oracle.jdbc.driver.T4CStatement.doOall8(T4CStatement.java:191)
+    at oracle.jdbc.driver.T4CStatement.executeForDescribe(T4CStatement.java:750)
+    at oracle.jdbc.driver.OracleStatement.executeMaybeDescribe(OracleStatement.java:984)
+    at oracle.jdbc.driver.OracleStatement.doExecuteWithTimeout(OracleStatement.java:1181)
+    at oracle.jdbc.driver.OracleStatement.executeInternal(OracleStatement.java:1825)
+    at oracle.jdbc.driver.OracleStatement.execute(OracleStatement.java:1776)
+
+2025-04-05 08:19:15.222 WARN  [http-nio-8080-exec-20] c.m.controller.ApiController - Access denied: status=403, user=guest
+
+2025-04-05 08:19:20.333 ERROR [http-nio-8080-exec-21] c.m.dao.ImportDao - PostgreSQL error: invalid input syntax for type timestamp
+org.postgresql.util.PSQLException: ERROR: invalid input syntax for type timestamp: "2025-02-30 10:00:00"
+    at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2675)
+    at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2365)
+    at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:355)
+    at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:478)
+    at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:406)
