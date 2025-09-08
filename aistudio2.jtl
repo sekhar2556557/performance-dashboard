@@ -1,0 +1,221 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1753365351402,2869,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-3,text,true,,4450,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2868,0,2296
+1753365351725,2542,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-7,text,true,,4448,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2541,0,1973
+1753365351447,2824,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-4,text,true,,4444,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2823,0,2251
+1753365351819,2463,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-8,text,true,,4444,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2463,0,1879
+1753365351538,2797,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-5,text,true,,4444,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2797,0,2160
+1753365351910,2430,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-9,text,true,,4446,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2430,0,1788
+1753365351402,2949,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-2,text,true,,4444,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2947,0,2296
+1753365351633,2723,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-6,text,true,,4444,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,2723,0,2065
+1753365352001,2514,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-10,text,true,,4448,656,10,10,https://api.growstack.ai/users/api/v1/auth/login,2514,0,2075
+1753365351402,3118,https://api.growstack.ai/users/api/v1/auth/login,200,OK,Thread Group 1-1,text,true,,4444,655,10,10,https://api.growstack.ai/users/api/v1/auth/login,3118,0,2678
+1753365354308,321,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-7,text,true,,629,3199,10,10,https://api.growstack.ai/users/api/v1,321,0,0
+1753365354308,329,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-8,text,true,,757,3195,10,10,https://api.growstack.ai/users/api/v1,329,0,0
+1753365354308,333,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-3,text,true,,759,3201,10,10,https://api.growstack.ai/users/api/v1,333,0,0
+1753365354308,340,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-4,text,true,,755,3195,10,10,https://api.growstack.ai/users/api/v1,340,0,0
+1753365354337,315,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-5,text,true,,629,3195,10,10,https://api.growstack.ai/users/api/v1,311,0,0
+1753365354342,318,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-9,text,true,,755,3197,10,10,https://api.growstack.ai/users/api/v1,318,0,0
+1753365354353,315,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-2,text,true,,629,3195,10,10,https://api.growstack.ai/users/api/v1,315,0,0
+1753365354359,324,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-6,text,true,,629,3195,10,10,https://api.growstack.ai/users/api/v1,323,0,0
+1753365354517,305,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-10,text,true,,631,3197,10,10,https://api.growstack.ai/users/api/v1,305,0,0
+1753365354522,305,https://api.growstack.ai/users/api/v1,200,OK,Thread Group 1-1,text,true,,629,3195,10,10,https://api.growstack.ai/users/api/v1,305,0,0
+1753365354654,1442,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-4,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1059,0,721
+1753365354825,1271,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-10,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,893,0,581
+1753365354637,1459,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-7,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1077,0,754
+1753365354673,1424,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-2,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1424,0,726
+1753365354663,1434,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-9,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1434,0,736
+1753365354830,1267,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-1,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1267,0,628
+1753365354640,1457,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-8,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1457,0,750
+1753365354688,1409,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-6,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1409,0,704
+1753365354646,1451,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-3,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1451,0,735
+1753365356098,295,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-10,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,295,0,0
+1753365356098,300,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-4,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,300,0,0
+1753365356101,305,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-8,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,305,0,0
+1753365356101,306,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-6,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,306,0,0
+1753365356098,311,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-7,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,311,0,0
+1753365356098,312,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-2,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,312,0,0
+1753365356100,313,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-9,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,313,0,0
+1753365356101,316,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-1,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,316,0,0
+1753365356102,320,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-3,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,320,0,0
+1753365354656,2054,https://growstack.ai/app/ai-studio?_rsc=v7ngm,200,OK,Thread Group 1-5,text,true,,14065,1037,10,10,https://growstack.ai/app/ai-studio?_rsc=v7ngm,1057,0,722
+1753365356711,307,https://growstack.ai/app/ai-studio?_rsc=eue2f,200,OK,Thread Group 1-5,text,true,,14065,1022,10,10,https://growstack.ai/app/ai-studio?_rsc=eue2f,307,0,0
+1753365356399,619,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-4,text,true,,53560,3206,10,10,https://api.growstack.ai/ai/api/v1/assistant,320,0,0
+1753365356411,622,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-7,text,true,,53436,3210,10,10,https://api.growstack.ai/ai/api/v1/assistant,325,0,0
+1753365356419,636,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-1,text,true,,53564,3206,10,10,https://api.growstack.ai/ai/api/v1/assistant,337,0,0
+1753365356423,642,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-3,text,true,,53436,3210,10,10,https://api.growstack.ai/ai/api/v1/assistant,333,0,0
+1753365356407,664,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-8,text,true,,53568,3208,10,10,https://api.growstack.ai/ai/api/v1/assistant,344,0,0
+1753365356414,657,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-9,text,true,,53562,3206,10,10,https://api.growstack.ai/ai/api/v1/assistant,336,0,0
+1753365356394,932,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-10,text,true,,53436,3208,10,10,https://api.growstack.ai/ai/api/v1/assistant,623,0,0
+1753365357020,306,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-4,text,true,,472,3218,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,306,0,0
+1753365357035,316,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-7,text,true,,346,3224,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,316,0,0
+1753365356411,940,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-2,text,true,,53436,3206,10,10,https://api.growstack.ai/ai/api/v1/assistant,638,0,0
+1753365356408,947,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-6,text,true,,53436,3206,10,10,https://api.growstack.ai/ai/api/v1/assistant,334,0,0
+1753365357056,309,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-1,text,true,,472,3222,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,309,0,0
+1753365357067,309,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-3,text,true,,472,3224,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,309,0,0
+1753365357072,327,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-9,text,true,,346,3220,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,326,0,0
+1753365357072,327,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-8,text,true,,346,3226,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,326,0,0
+1753365357327,304,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-10,text,true,,472,3222,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,303,0,0
+1753365357327,312,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-4,text,true,,1497,3210,10,10,https://api.growstack.ai/users/api/v1/plan-usage,312,0,0
+1753365357019,624,https://api.growstack.ai/ai/api/v1/assistant,200,OK,Thread Group 1-5,text,true,,53564,3206,10,10,https://api.growstack.ai/ai/api/v1/assistant,326,0,0
+1753365357353,311,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-2,text,true,,470,3220,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,310,0,0
+1753365357352,315,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-7,text,true,,1497,3214,10,10,https://api.growstack.ai/users/api/v1/plan-usage,315,0,0
+1753365357356,313,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-6,text,true,,346,3220,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,311,0,0
+1753365357367,309,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-1,text,true,,1497,3210,10,10,https://api.growstack.ai/users/api/v1/plan-usage,309,0,0
+1753365357378,317,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-3,text,true,,1497,3210,10,10,https://api.growstack.ai/users/api/v1/plan-usage,317,0,0
+1753365357400,320,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-9,text,true,,1497,3210,10,10,https://api.growstack.ai/users/api/v1/plan-usage,319,0,0
+1753365357400,323,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-8,text,true,,1497,3216,10,10,https://api.growstack.ai/users/api/v1/plan-usage,323,0,0
+1753365357641,298,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,298,0,0
+1753365357632,309,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-10,text,true,,1497,3210,10,10,https://api.growstack.ai/users/api/v1/plan-usage,309,0,0
+1753365357644,304,https://api.growstack.ai/users/api/v1/social-media/profile,200,OK,Thread Group 1-5,text,true,,470,3222,10,10,https://api.growstack.ai/users/api/v1/social-media/profile,303,0,0
+1753365357668,305,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,305,0,0
+1753365357665,313,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-2,text,true,,1497,3208,10,10,https://api.growstack.ai/users/api/v1/plan-usage,313,0,0
+1753365357671,313,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-6,text,true,,1497,3210,10,10,https://api.growstack.ai/users/api/v1/plan-usage,313,0,0
+1753365357677,312,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,312,0,0
+1753365357696,299,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,299,0,0
+1753365357725,310,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,310,0,0
+1753365357721,315,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,315,0,0
+1753365357942,307,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,307,0,0
+1753365357941,308,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,308,0,0
+1753365357948,310,https://api.growstack.ai/users/api/v1/plan-usage,200,OK,Thread Group 1-5,text,true,,1623,3208,10,10,https://api.growstack.ai/users/api/v1/plan-usage,310,0,0
+1753365357974,306,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,306,0,0
+1753365357985,308,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,308,0,0
+1753365357979,314,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,314,0,0
+1753365357996,301,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,301,0,0
+1753365357990,316,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,316,0,0
+1753365358037,300,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,300,0,0
+1753365358037,310,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,310,0,0
+1753365358250,292,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,292,0,0
+1753365358250,306,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,305,0,0
+1753365358260,300,https://growstack.ai/app/ai-studio?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,14065,1071,10,10,https://growstack.ai/app/ai-studio?_rsc=1l03b,300,0,0
+1753365358282,302,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,302,0,0
+1753365358298,301,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,301,0,0
+1753365358294,305,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,305,0,0
+1753365358294,311,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,310,0,0
+1753365358307,311,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,311,0,0
+1753365358338,299,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,299,0,0
+1753365358348,309,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,309,0,0
+1753365358543,293,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,293,0,0
+1753365358556,300,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,300,0,0
+1753365358561,304,https://growstack.ai/app/ai-agent?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,13095,1070,10,10,https://growstack.ai/app/ai-agent?_rsc=1l03b,304,0,0
+1753365358585,304,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,304,0,0
+1753365358600,301,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,301,0,0
+1753365358600,305,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,305,0,0
+1753365358606,312,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,312,0,0
+1753365358619,315,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,314,0,0
+1753365358638,300,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,300,0,0
+1753365358658,310,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,310,0,0
+1753365358857,309,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-4,text,true,,337,3215,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,308,0,0
+1753365358837,329,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,329,0,0
+1753365351445,7664,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-4,,true,,143065,23054,10,10,null,6979,58,2972
+1753365358867,300,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,13787,1080,10,10,https://growstack.ai/app/workflow/dashboard?_rsc=1l03b,300,0,0
+1753365358890,305,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-7,text,true,,337,3219,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,304,0,0
+1753365351722,7408,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-7,,true,,142693,23076,10,10,null,6727,66,2727
+1753365358903,300,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,300,0,0
+1753365358906,311,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-3,text,true,,337,3215,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,311,0,0
+1753365351356,7758,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-3,,true,,142951,23070,10,10,null,7448,104,3031
+1753365358919,308,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,308,0,0
+1753365358934,303,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-1,text,true,,337,3215,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,303,0,0
+1753365351196,7817,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-1,,true,,142943,23058,10,10,null,7517,223,3306
+1753365358939,315,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-8,text,true,,465,3221,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,315,0,0
+1753365351816,7392,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-8,,true,,143077,23076,10,10,null,7071,47,2629
+1753365358969,310,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-9,text,true,,337,3215,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,310,0,0
+1753365351908,7353,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-9,,true,,142943,23058,10,10,null,7030,19,2524
+1753365359167,306,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,306,0,0
+1753365359167,306,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-10,text,true,,337,3215,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,306,0,0
+1753365359168,305,https://growstack.ai/app/credit-system?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,12923,1075,10,10,https://growstack.ai/app/credit-system?_rsc=1l03b,305,0,0
+1753365351997,7457,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-10,,true,,142821,23063,10,10,null,6769,19,2656
+1753365359196,310,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,310,0,0
+1753365359204,306,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-6,text,true,,337,3215,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,306,0,0
+1753365351629,7855,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-6,,true,,142689,23056,10,10,null,7239,26,2769
+1753365359219,297,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,297,0,0
+1753365359229,307,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-2,text,true,,337,3213,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,307,0,0
+1753365351266,8116,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-2,,true,,142813,23052,10,10,null,7810,155,3022
+1753365359239,308,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,308,0,0
+1753365359256,306,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,306,0,0
+1753365359281,313,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,313,0,0
+1753365359474,307,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,307,0,0
+1753365359474,307,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,307,0,0
+1753365359474,323,https://api.growstack.ai/users/api/v1/brand-voice/all,200,OK,Thread Group 1-5,text,true,,337,3215,10,10,https://api.growstack.ai/users/api/v1/brand-voice/all,323,0,0
+1753365351535,8243,Login,200,"Number of samples in transaction : 12, number of failing samples : 0",Thread Group 1-5,,true,,143067,23056,10,10,null,6943,20,2882
+1753365359507,304,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,303,0,0
+1753365359510,320,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,320,0,0
+1753365359518,315,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,315,0,0
+1753365359537,314,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,314,0,0
+1753365359548,310,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,310,0,0
+1753365359563,301,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,301,0,0
+1753365359595,311,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,311,0,0
+1753365359783,306,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,306,0,0
+1753365359783,306,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,306,0,0
+1753365359799,297,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,13697,1083,10,10,https://growstack.ai/app/ai-studio/custom-gpts?_rsc=1l03b,297,0,0
+1753365359812,306,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,305,0,0
+1753365359831,300,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,300,0,0
+1753365359833,301,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,301,0,0
+1753365359852,311,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,311,0,0
+1753365359865,301,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,301,0,0
+1753365359859,313,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,313,0,0
+1753365359907,311,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,311,0,0
+1753365360095,294,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,294,0,0
+1753365360090,302,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-4,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,302,0,0
+1753365359167,1221,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,55211,4337,10,10,null,1221,4,0
+1753365360392,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1753365360097,301,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,14031,1083,10,10,https://growstack.ai/app/ai-studio/ai-articles?_rsc=1l03b,301,0,0
+1753365360119,301,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-7,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,301,0,0
+1753365359196,1221,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-7,,true,,55211,4337,10,10,null,1219,4,0
+1753365360421,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360132,299,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,299,0,0
+1753365360135,299,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-3,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,299,0,0
+1753365359218,1212,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,55211,4337,10,10,null,1212,5,0
+1753365360435,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360167,299,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-8,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,299,0,0
+1753365359255,1207,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-8,,true,,55211,4337,10,10,null,1207,5,0
+1753365360467,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360164,309,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,309,0,0
+1753365360173,317,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-1,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,317,0,0
+1753365359238,1248,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,55211,4337,10,10,null,1248,5,0
+1753365360491,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360219,312,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-9,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,312,0,0
+1753365359280,1247,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-9,,true,,55211,4337,10,10,null,1247,5,0
+1753365360532,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360390,293,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-10,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,293,0,0
+1753365359474,1200,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-10,,true,,55211,4337,10,10,null,1200,10,0
+1753365360684,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360400,297,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,13455,1086,10,10,https://growstack.ai/app/ai-studio/text-to-avatar?_rsc=1l03b,297,0,0
+1753365360432,300,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-6,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,300,0,0
+1753365359510,1219,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-6,,true,,55211,4337,10,10,null,1219,4,0
+1753365360733,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360474,314,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-2,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,314,0,0
+1753365359537,1248,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,55211,4337,10,10,null,1248,4,0
+1753365360789,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360698,297,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,200,OK,Thread Group 1-5,text,true,,14028,1085,10,10,https://growstack.ai/app/ai-studio/ai-playground?_rsc=1l03b,297,0,0
+1753365359798,1192,Click_on_AIstudio,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,55211,4337,10,10,null,1192,5,0
+1753365360996,0,Click_on_AI_LLM_comparison,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1753365360394,771,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-4,text,false,,1159,3076,10,10,https://rest-ltd.happierleads.com/ai/api/v1/playground,770,0,428
+1753365360393,771,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-4,,false,,1159,3076,10,10,null,770,3,428
+1753365360422,755,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-7,text,false,,1157,3076,10,10,https://rest-ltd.happierleads.com/ai/api/v1/playground,755,0,399
+1753365360421,755,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-7,,false,,1157,3076,10,10,null,755,2,399
+1753365360493,685,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-1,text,false,,1163,3076,10,10,https://rest-ltd.happierleads.com/ai/api/v1/playground,685,0,327
+1753365360491,685,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-1,,false,,1163,3076,10,10,null,685,3,327
+1753365360791,632,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-2,text,false,,1157,3076,10,10,https://rest-ltd.happierleads.com/ai/api/v1/playground,632,0,250
+1753365360789,632,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-2,,false,,1157,3076,10,10,null,632,3,250
+1753365361168,281,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-4,text,false,,1155,3075,10,10,https://rest-ltd.happierleads.com/ai/api/v1/playground,281,0,0
+1753365361179,299,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-1,text,false,,1155,3075,9,9,https://rest-ltd.happierleads.com/ai/api/v1/playground,299,0,0
+1753365361178,313,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-7,text,false,,1157,3075,8,8,https://rest-ltd.happierleads.com/ai/api/v1/playground,313,0,0
+1753365360468,1150,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-8,text,false,,1160,3076,7,7,https://rest-ltd.happierleads.com/ai/api/v1/playground,1149,0,353
+1753365360467,1150,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-8,,false,,1160,3076,7,7,null,1149,1,353
+1753365360997,625,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-5,text,false,,1159,3076,7,7,https://rest-ltd.happierleads.com/ai/api/v1/playground,625,0,252
+1753365360996,625,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-5,,false,,1159,3076,7,7,null,625,2,252
+1753365361424,292,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-2,text,false,,1165,3075,7,7,https://rest-ltd.happierleads.com/ai/api/v1/playground,292,0,0
+1753365361623,312,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-5,text,false,,1157,3075,6,6,https://rest-ltd.happierleads.com/ai/api/v1/playground,312,0,0
+1753365361618,392,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-8,text,false,,1163,3075,5,5,https://rest-ltd.happierleads.com/ai/api/v1/playground,392,0,0
+1753365360436,1777,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-3,text,false,,1157,3076,4,4,https://rest-ltd.happierleads.com/ai/api/v1/playground,1776,0,385
+1753365360435,1777,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-3,,false,,1157,3076,4,4,null,1776,2,385
+1753365360534,2446,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-9,text,false,,1156,3076,4,4,https://rest-ltd.happierleads.com/ai/api/v1/playground,2446,0,285
+1753365360532,2446,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-9,,false,,1156,3076,4,4,null,2446,3,285
+1753365360734,2426,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-6,text,false,,1160,3076,4,4,https://rest-ltd.happierleads.com/ai/api/v1/playground,2425,0,248
+1753365360733,2426,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-6,,false,,1160,3076,4,4,null,2425,1,248
+1753365362982,695,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-9,text,false,,1156,3075,4,4,https://rest-ltd.happierleads.com/ai/api/v1/playground,695,0,0
+1753365362214,1572,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-3,text,false,,1158,3075,3,3,https://rest-ltd.happierleads.com/ai/api/v1/playground,1572,0,0
+1753365363161,690,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-6,text,false,,1158,3075,2,2,https://rest-ltd.happierleads.com/ai/api/v1/playground,690,0,0
+1753365360685,3281,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-10,text,false,,1162,3076,1,1,https://rest-ltd.happierleads.com/ai/api/v1/playground,3281,0,268
+1753365360684,3281,Change Gpt,,"Number of samples in transaction : 1, number of failing samples : 1",Thread Group 1-10,,false,,1162,3076,1,1,null,3281,2,268
+1753365363967,1755,https://api.growstack.ai/ai/api/v1/playground,404,Not Found,Thread Group 1-10,text,false,,1158,3075,1,1,https://rest-ltd.happierleads.com/ai/api/v1/playground,1755,0,0

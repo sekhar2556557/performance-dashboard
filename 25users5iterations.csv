@@ -1,0 +1,5 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+login,24,1445,1469,1673,1675,1716,1088,1716,0.000%,1.61279,2.05,1.80
+http://aba006616720f4c778240041eaba89ac-1013069935.us-east-1.elb.amazonaws.com:1000/ragapi/metrics?page=1&page_size=10,120,628,585,847,1006,1123,370,1200,0.000%,7.46965,14.05,3.08
+metrics,120,628,585,847,1006,1123,370,1200,0.000%,7.46919,14.05,3.08
+TOTAL,264,702,598,1100,1468,1545,370,1716,0.000%,14.99489,27.38,7.14
